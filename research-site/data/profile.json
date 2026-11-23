@@ -192,7 +192,7 @@
         "authors": "B Ma, W Guo, J Zhang",
         "journal": "IEEE Access 8, 35606-35637, 2020",
         "year": "2020",
-        "citations": 133,
+        "citations": 140,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:d1gkVwhDpl0C",
         "source": "scholar"
       },
@@ -210,7 +210,7 @@
         "authors": "Bo Ma, Jiliang Zhang, Zitian Zhang, Jie Zhang",
         "journal": "IEEE Internet of Things Journal, 2023",
         "year": "2023",
-        "citations": 20,
+        "citations": 22,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:IjCSPb-OGe4C",
         "source": "scholar"
       },
@@ -237,7 +237,7 @@
         "authors": "S Liu, Y Feng, S Yang, B Ma, C Li",
         "journal": "IEEE Antennas and Wireless Propagation Letters, 2025",
         "year": "2025",
-        "citations": 11,
+        "citations": 12,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:5nxA0vEk-isC",
         "source": "scholar"
       },
@@ -246,7 +246,7 @@
         "authors": "B Ma, Y Pan, Y Xu, Z Gao, Z Zhang, C Chen, C Li",
         "journal": "IEEE Internet of Things Journal, 2025",
         "year": "2025",
-        "citations": 10,
+        "citations": 11,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:Se3iqnhoufwC",
         "source": "scholar"
       },
@@ -255,7 +255,7 @@
         "authors": "B Ma, X Hu, Y Pan, Q Lu, C Li",
         "journal": "IEEE Transactions on Services Computing 18 (4), 2295-2309, 2025",
         "year": "2025",
-        "citations": 9,
+        "citations": 10,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:0EnyYjriUFMC",
         "source": "scholar"
       },
@@ -273,8 +273,17 @@
         "authors": "NC Luong, Z Sui, DV Le, J Cao, B Ma, ND Hai, R Zhang, VV Quang, ...",
         "journal": "IEEE Internet of Things Journal, 2025",
         "year": "2025",
-        "citations": 6,
+        "citations": 7,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:Zph67rFs4hoC",
+        "source": "scholar"
+      },
+      {
+        "title": "Noma-enabled joint trajectory and resource allocation optimisation in 6g low-altitude networks: A ppo-based approach",
+        "authors": "Z Wang, J Zhao, H Cao, B Ma, J Zhang, B Hu",
+        "journal": "2025 IEEE/CIC International Conference on Communications in China (ICCC …, 2025",
+        "year": "2025",
+        "citations": 6,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:KlAtU1dfN6UC",
         "source": "scholar"
       },
       {
@@ -287,6 +296,15 @@
         "source": "scholar"
       },
       {
+        "title": "ARGCN: An intelligent prediction model for SDN network performance",
+        "authors": "B Ma, Q Lu, X Fang, J Liao, H Liu, Z Chen, C Li",
+        "journal": "Peer-to-Peer Networking and Applications 17 (3), 1422-1441, 2024",
+        "year": "2024",
+        "citations": 6,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:eQOLeE2rZwMC",
+        "source": "scholar"
+      },
+      {
         "title": "Modelling mobile traffic patterns using a generative adversarial neural networks",
         "authors": "B Ma, B Yang, Z Zhang, J Zhang",
         "journal": "NOMS 2020-2020 IEEE/IFIP Network Operations and Management Symposium, 1-7, 2020",
@@ -296,30 +314,12 @@
         "source": "scholar"
       },
       {
-        "title": "Noma-enabled joint trajectory and resource allocation optimisation in 6g low-altitude networks: A ppo-based approach",
-        "authors": "Z Wang, J Zhao, H Cao, B Ma, J Zhang, B Hu",
-        "journal": "2025 IEEE/CIC International Conference on Communications in China (ICCC …, 2025",
-        "year": "2025",
-        "citations": 5,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:KlAtU1dfN6UC",
-        "source": "scholar"
-      },
-      {
         "title": "GEEK-Explainer: An Efficient Interpretation Method for Graph Neural Networks in SDN",
         "authors": "S Liu, C Li, C Chen, B Ma, Z Chen, X Wang, Y Zhang",
         "journal": "IEEE Transactions on Cognitive Communications and Networking, 2025",
         "year": "2025",
         "citations": 5,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:8k81kl-MbHgC",
-        "source": "scholar"
-      },
-      {
-        "title": "ARGCN: An intelligent prediction model for SDN network performance",
-        "authors": "B Ma, Q Lu, X Fang, J Liao, H Liu, Z Chen, C Li",
-        "journal": "Peer-to-Peer Networking and Applications 17 (3), 1422-1441, 2024",
-        "year": "2024",
-        "citations": 5,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:eQOLeE2rZwMC",
         "source": "scholar"
       },
       {
@@ -336,8 +336,17 @@
         "authors": "H Wang, Z Chen, G Li, B Ma, C Li",
         "journal": "Autonomous Agents and Multi-Agent Systems 40 (1), 25, 2026",
         "year": "2026",
-        "citations": 2,
+        "citations": 3,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:ULOm3_A8WrAC",
+        "source": "scholar"
+      },
+      {
+        "title": "Integrated UAV-enabled disaster recovery: Convex optimization for power, bandwidth, and trajectory in multi-role aerial networks",
+        "authors": "B Ma, Y Feng, Y Huang, Z Shen, H Kuang, C Li",
+        "journal": "Ad Hoc Networks, 104181, 2026",
+        "year": "2026",
+        "citations": 2,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:4TOpqqG69KYC",
         "source": "scholar"
       },
       {
@@ -350,12 +359,30 @@
         "source": "scholar"
       },
       {
+        "title": "PF-Exec: Large-Scale UAV Relay Load Balancing with an Anchored Potential Direction Decider and a Per-Dimension Gain-Learning Executor",
+        "authors": "L Zeng, H Jia, Y Li, Y Gao, B Ma",
+        "journal": "arXiv preprint arXiv:2611.17492, 2026",
+        "year": "2026",
+        "citations": 1,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:L8Ckcad2t8MC",
+        "source": "scholar"
+      },
+      {
         "title": "Transformer-Enhanced Reinforcement Learning: Fundamentals and Applications in Communication Networks",
         "authors": "NC Luong, S Feng, ND Hai, Z Sui, B Ma, M Xu, Z Dong, Q Zhao, NDD Anh, ...",
         "journal": "IEEE Communications Surveys & Tutorials, 2026",
         "year": "2026",
         "citations": 1,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:aqlVkmm33-oC",
+        "source": "scholar"
+      },
+      {
+        "title": "From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks",
+        "authors": "NC Luong, Z Sui, J Cao, M Xu, ND Hai, Z Dong, NDD Anh, Q Zhao, ...",
+        "journal": "arXiv preprint arXiv:2605.25531, 2026",
+        "year": "2026",
+        "citations": 1,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:qxL8FJ1GzNcC",
         "source": "scholar"
       },
       {
@@ -386,6 +413,15 @@
         "source": "scholar"
       },
       {
+        "title": "Convergence Properties of PF-Exec: Homogeneous Structure, Anchored Closed Form, and Gain Dynamics",
+        "authors": "H Jia, L Zeng, Y Li, Y Gao, B Ma",
+        "journal": "arXiv preprint arXiv:2611.17488, 2026",
+        "year": "2026",
+        "citations": 0,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:7PzlFSSx8tAC",
+        "source": "scholar"
+      },
+      {
         "title": "Artificial Intelligence for Spatially Reconfigurable Antennas: Movable, Fluid, and Pinching Antenna Systems",
         "authors": "N Cong Luong, Z Sui, TH Vu, J Cao, B Ma, T Van Le, X Zhan, ND Hai, ...",
         "journal": "arXiv e-prints, arXiv: 2608.00255, 2026",
@@ -410,24 +446,6 @@
         "year": "2026",
         "citations": 0,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:4DMP91E08xMC",
-        "source": "scholar"
-      },
-      {
-        "title": "From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks",
-        "authors": "NC Luong, Z Sui, J Cao, M Xu, ND Hai, Z Dong, NDD Anh, Q Zhao, ...",
-        "journal": "arXiv preprint arXiv:2605.25531, 2026",
-        "year": "2026",
-        "citations": 0,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:qxL8FJ1GzNcC",
-        "source": "scholar"
-      },
-      {
-        "title": "Integrated UAV-enabled disaster recovery: Convex optimization for power, bandwidth, and trajectory in multi-role aerial networks",
-        "authors": "B Ma, Y Feng, Y Huang, Z Shen, H Kuang, C Li",
-        "journal": "Ad Hoc Networks, 104181, 2026",
-        "year": "2026",
-        "citations": 0,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:4TOpqqG69KYC",
         "source": "scholar"
       },
       {
@@ -468,9 +486,9 @@
       }
     ],
     "metrics": {
-      "citations": 313,
+      "citations": 333,
       "hIndex": 8,
-      "i10Index": 7
+      "i10Index": 8
     },
     "hasMore": false,
     "sourceUrl": "https://scholar.google.com/citations?user=Of3da04AAAAJ&hl=zh-CN"
@@ -624,27 +642,27 @@
   },
   "sourceStatus": {
     "school": {
-      "updatedAt": "2026-11-16T07:44:07.060Z",
-      "checkedAt": "2026-11-16T07:44:07.060Z",
+      "updatedAt": "2026-11-23T08:40:54.860Z",
+      "checkedAt": "2026-11-23T08:40:54.860Z",
       "error": null
     },
     "scholar": {
-      "updatedAt": "2026-10-12T07:02:55.499Z",
-      "checkedAt": "2026-11-16T07:44:07.060Z",
-      "error": "来源暂不可用 (403)"
+      "updatedAt": "2026-11-23T08:40:54.860Z",
+      "checkedAt": "2026-11-23T08:40:54.860Z",
+      "error": null
     },
     "crossref": {
-      "updatedAt": "2026-11-16T07:44:07.060Z",
-      "checkedAt": "2026-11-16T07:44:07.060Z",
+      "updatedAt": "2026-11-23T08:40:54.860Z",
+      "checkedAt": "2026-11-23T08:40:54.860Z",
       "error": null
     },
     "news": {
-      "updatedAt": "2026-11-16T07:44:07.060Z",
-      "checkedAt": "2026-11-16T07:44:07.060Z",
+      "updatedAt": "2026-11-23T08:40:54.860Z",
+      "checkedAt": "2026-11-23T08:40:54.860Z",
       "error": null
     }
   },
   "storageAvailable": true,
   "initialSnapshot": false,
-  "total": 33
+  "total": 35
 }
