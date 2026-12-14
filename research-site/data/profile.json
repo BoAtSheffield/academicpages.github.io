@@ -192,7 +192,7 @@
         "authors": "B Ma, W Guo, J Zhang",
         "journal": "IEEE Access 8, 35606-35637, 2020",
         "year": "2020",
-        "citations": 140,
+        "citations": 144,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:d1gkVwhDpl0C",
         "source": "scholar"
       },
@@ -201,7 +201,7 @@
         "authors": "B Ma, B Yang, Y Zhu, J Zhang",
         "journal": "IEEE Access 8, 8405-8417, 2020",
         "year": "2020",
-        "citations": 48,
+        "citations": 49,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:u-x6o8ySG0sC",
         "source": "scholar"
       },
@@ -210,7 +210,7 @@
         "authors": "Bo Ma, Jiliang Zhang, Zitian Zhang, Jie Zhang",
         "journal": "IEEE Internet of Things Journal, 2023",
         "year": "2023",
-        "citations": 22,
+        "citations": 24,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:IjCSPb-OGe4C",
         "source": "scholar"
       },
@@ -242,21 +242,21 @@
         "source": "scholar"
       },
       {
+        "title": "Optimizing profit and delay in computing power network via deep deterministic policy gradient: A task decomposition and computing path optimization approach",
+        "authors": "B Ma, X Hu, Y Pan, Q Lu, C Li",
+        "journal": "IEEE Transactions on Services Computing 18 (4), 2295-2309, 2025",
+        "year": "2025",
+        "citations": 12,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:0EnyYjriUFMC",
+        "source": "scholar"
+      },
+      {
         "title": "UAV-Assisted Computing Power Network Task Allocation and 3D Urban Trajectory Optimization",
         "authors": "B Ma, Y Pan, Y Xu, Z Gao, Z Zhang, C Chen, C Li",
         "journal": "IEEE Internet of Things Journal, 2025",
         "year": "2025",
         "citations": 11,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:Se3iqnhoufwC",
-        "source": "scholar"
-      },
-      {
-        "title": "Optimizing profit and delay in computing power network via deep deterministic policy gradient: A task decomposition and computing path optimization approach",
-        "authors": "B Ma, X Hu, Y Pan, Q Lu, C Li",
-        "journal": "IEEE Transactions on Services Computing 18 (4), 2295-2309, 2025",
-        "year": "2025",
-        "citations": 10,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:0EnyYjriUFMC",
         "source": "scholar"
       },
       {
@@ -278,21 +278,21 @@
         "source": "scholar"
       },
       {
+        "title": "UAV-enabled relaying and edge computing: Hybrid network optimization",
+        "authors": "B Ma, J Ye, S Feng, C Li, D Niyato, DI Kim",
+        "journal": "IEEE Transactions on Vehicular Technology 74 (7), 11644-11649, 2025",
+        "year": "2025",
+        "citations": 7,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:UebtZRa9Y70C",
+        "source": "scholar"
+      },
+      {
         "title": "Noma-enabled joint trajectory and resource allocation optimisation in 6g low-altitude networks: A ppo-based approach",
         "authors": "Z Wang, J Zhao, H Cao, B Ma, J Zhang, B Hu",
         "journal": "2025 IEEE/CIC International Conference on Communications in China (ICCC …, 2025",
         "year": "2025",
         "citations": 6,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:KlAtU1dfN6UC",
-        "source": "scholar"
-      },
-      {
-        "title": "UAV-enabled relaying and edge computing: Hybrid network optimization",
-        "authors": "B Ma, J Ye, S Feng, C Li, D Niyato, DI Kim",
-        "journal": "IEEE Transactions on Vehicular Technology 74 (7), 11644-11649, 2025",
-        "year": "2025",
-        "citations": 6,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:UebtZRa9Y70C",
         "source": "scholar"
       },
       {
@@ -341,12 +341,30 @@
         "source": "scholar"
       },
       {
+        "title": "Transformer-Enhanced Reinforcement Learning: Fundamentals and Applications in Communication Networks",
+        "authors": "NC Luong, S Feng, ND Hai, Z Sui, B Ma, M Xu, Z Dong, Q Zhao, NDD Anh, ...",
+        "journal": "IEEE Communications Surveys & Tutorials, 2026",
+        "year": "2026",
+        "citations": 3,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:aqlVkmm33-oC",
+        "source": "scholar"
+      },
+      {
         "title": "Integrated UAV-enabled disaster recovery: Convex optimization for power, bandwidth, and trajectory in multi-role aerial networks",
         "authors": "B Ma, Y Feng, Y Huang, Z Shen, H Kuang, C Li",
         "journal": "Ad Hoc Networks, 104181, 2026",
         "year": "2026",
         "citations": 2,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:4TOpqqG69KYC",
+        "source": "scholar"
+      },
+      {
+        "title": "Distance-Based Multicast Scheduling for mmWave Networks Leveraging Reflections",
+        "authors": "C Chen, Y Xue, Y Li, SJ Baek, X Yu, B Ma, C Li",
+        "journal": "IEEE Wireless Communications Letters, 2025",
+        "year": "2025",
+        "citations": 2,
+        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:kNdYIx-mwKoC",
         "source": "scholar"
       },
       {
@@ -368,30 +386,12 @@
         "source": "scholar"
       },
       {
-        "title": "Transformer-Enhanced Reinforcement Learning: Fundamentals and Applications in Communication Networks",
-        "authors": "NC Luong, S Feng, ND Hai, Z Sui, B Ma, M Xu, Z Dong, Q Zhao, NDD Anh, ...",
-        "journal": "IEEE Communications Surveys & Tutorials, 2026",
-        "year": "2026",
-        "citations": 1,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:aqlVkmm33-oC",
-        "source": "scholar"
-      },
-      {
         "title": "From Denoising to Decision Making: A Survey on Diffusion Model-Enabled Deep Reinforcement Learning for Wireless Networks",
         "authors": "NC Luong, Z Sui, J Cao, M Xu, ND Hai, Z Dong, NDD Anh, Q Zhao, ...",
         "journal": "arXiv preprint arXiv:2605.25531, 2026",
         "year": "2026",
         "citations": 1,
         "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:qxL8FJ1GzNcC",
-        "source": "scholar"
-      },
-      {
-        "title": "Distance-Based Multicast Scheduling for mmWave Networks Leveraging Reflections",
-        "authors": "C Chen, Y Xue, Y Li, SJ Baek, X Yu, B Ma, C Li",
-        "journal": "IEEE Wireless Communications Letters, 2025",
-        "year": "2025",
-        "citations": 1,
-        "url": "https://scholar.google.com/citations?view_op=view_citation&hl=zh-CN&user=Of3da04AAAAJ&pagesize=100&citation_for_view=Of3da04AAAAJ:kNdYIx-mwKoC",
         "source": "scholar"
       },
       {
@@ -486,7 +486,7 @@
       }
     ],
     "metrics": {
-      "citations": 333,
+      "citations": 346,
       "hIndex": 8,
       "i10Index": 8
     },
@@ -642,23 +642,23 @@
   },
   "sourceStatus": {
     "school": {
-      "updatedAt": "2026-12-07T09:33:10.749Z",
-      "checkedAt": "2026-12-07T09:33:10.749Z",
+      "updatedAt": "2026-12-14T15:21:14.357Z",
+      "checkedAt": "2026-12-14T15:21:14.357Z",
       "error": null
     },
     "scholar": {
-      "updatedAt": "2026-11-23T08:40:54.860Z",
-      "checkedAt": "2026-12-07T09:33:10.749Z",
-      "error": "来源暂不可用 (403)"
+      "updatedAt": "2026-12-14T15:21:14.357Z",
+      "checkedAt": "2026-12-14T15:21:14.357Z",
+      "error": null
     },
     "crossref": {
-      "updatedAt": "2026-12-07T09:33:10.749Z",
-      "checkedAt": "2026-12-07T09:33:10.749Z",
+      "updatedAt": "2026-12-14T15:21:14.357Z",
+      "checkedAt": "2026-12-14T15:21:14.357Z",
       "error": null
     },
     "news": {
-      "updatedAt": "2026-12-07T09:33:10.749Z",
-      "checkedAt": "2026-12-07T09:33:10.749Z",
+      "updatedAt": "2026-12-14T15:21:14.357Z",
+      "checkedAt": "2026-12-14T15:21:14.357Z",
       "error": null
     }
   },
